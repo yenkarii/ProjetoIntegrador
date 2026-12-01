@@ -9,7 +9,6 @@ CREATE TABLE cliente (
 	cpf CHAR(11) NOT NULL UNIQUE,
 	data_cadastro DATETIME DEFAULT CURRENT_TIMESTAMP
 );
-cliente
 CREATE TABLE endereco (
 	id_endereco INT AUTO_INCREMENT PRIMARY KEY,
 	id_cliente INT NOT NULL,
@@ -31,7 +30,7 @@ CREATE TABLE produto (
 	nome VARCHAR(100) NOT NULL,
 	preco DECIMAL(10,2) NOT NULL,
 	estoque INT NOT NULL DEFAULT 0,
-	imagem VARCHAR(225 NOT NULL,
+	imagem VARCHAR(225),
 	FOREIGN KEY (id_categoria) REFERENCES categoria(id_categoria)
 );
 
@@ -73,3 +72,14 @@ CREATE TABLE nota_fiscal(
 );
 	
 SHOW TABLES;
+INSERT INTO categoria (nome) VALUES ('Cosméticos Naturais');
+INSERT INTO produto (id_categoria, nome, preco, estoque, imagem) VALUES (1, 'Sabonete Natural', 25.00, 20, 'https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?w=500');
+INSERT INTO produto (id_categoria, nome, preco, estoque, imagem) VALUES (1, 'Creme Hidratante', 39.90, 20, 'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500');
+INSERT INTO produto (id_categoria, nome, preco, estoque, imagem) VALUES (1, 'Óleo Corporal', 32.00, 20, 'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=500');
+INSERT INTO produto (id_categoria, nome, preco, estoque, imagem) VALUES (1, 'Shampoo Natural', 29.90, 20, 'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500');
+INSERT INTO produto (id_categoria, nome, preco, estoque, imagem) VALUES (1, 'Condicionador Natural', 31.90, 20, 'https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=500');
+INSERT INTO produto (id_categoria, nome, preco, estoque, imagem) VALUES (1, 'Máscara Facial', 35.00, 20, 'https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=500');
+INSERT INTO produto (id_categoria, nome, preco, estoque, imagem) VALUES (1, 'Esfoliante Natural', 27.90, 20, 'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500');
+INSERT INTO produto (id_categoria, nome, preco, estoque, imagem) VALUES (1, 'Protetor Labial', 15.00, 20, 'https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=500');
+INSERT INTO produto (id_categoria, nome, preco, estoque, imagem) VALUES (1, 'Sérum Facial', 45.90, 20, 'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=500');
+INSERT INTO produto (id_categoria, nome, preco, estoque, imagem) VALUES (1, 'Creme para as Mãos', 22.90, 20, 'https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?w=500');
